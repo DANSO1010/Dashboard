@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth fonts */
+html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+/* Background mesh + subtle grid */
+body {
+  background-image:
+    linear-gradient(to bottom right, rgba(255,255,255,0.03), rgba(255,255,255,0)),
+    radial-gradient(circle at 40% -10%, rgba(132,0,255,0.2), transparent 40%),
+    radial-gradient(circle at 110% 20%, rgba(0,153,255,0.2), transparent 30%),
+    radial-gradient(circle at -10% 100%, rgba(0,255,170,0.12), transparent 40%);
+  background-blend-mode: screen;
+}
+
+.p-card .p-card-title { @apply text-base font-semibold; }
+.p-button { @apply !rounded-xl; }
+
+/* Spotlight layer variable defaults */
+:root { --spot-x: 50%; --spot-y: 50%; --spot-r: 300px; --glow: 132,0,255; }
+
+.p-selectbutton .p-button {
+  /* fondo/borde/texto oscuros por defecto */
+  background-color: rgba(255,255,255,0.06) !important;
+  border: 1px solid rgba(255,255,255,0.18) !important;
+  color: rgba(255,255,255,0.9) !important;
+
+  /* misma altura que los otros botones */
+  height: 2.5rem !important; /* h-10 */
+  padding: 0 1rem !important; /* px-4 */
+  font-size: 0.875rem !important; /* text-sm */
+}
+
+/* estado destacado (seleccionado) */
+.p-selectbutton .p-button.p-highlight {
+  background-color: rgba(59,130,246,0.85) !important; /* azul */
+  border-color: rgba(59,130,246,0.4) !important;
+  color: #fff !important;
+}
+
+/* bordes como pill conjunto */
+.p-selectbutton .p-button { border-radius: 0 !important; }
+.p-selectbutton .p-button:not(:first-child) { margin-left: -1px !important; }
+.p-selectbutton .p-button:first-child {
+  border-top-left-radius: 0.75rem !important;
+  border-bottom-left-radius: 0.75rem !important;
+}
+.p-selectbutton .p-button:last-child {
+  border-top-right-radius: 0.75rem !important;
+  border-bottom-right-radius: 0.75rem !important;
+}
+
+/* === PrimeReact: Button pequeño con misma altura === */
+.p-button.p-button-sm {
+  height: 2.5rem !important;   /* h-10 */
+  padding: 0 1rem !important;  /* px-4 */
+  font-size: 0.875rem !important; /* text-sm */
+}
