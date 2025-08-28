@@ -2,7 +2,7 @@
 
 Este proyecto incluye **solo la vista** de un dashboard de administración basado en un layout estilo *Magic Bento*, compatible con **React 18**, **Next.js 15**, **TailwindCSS (3.x latest)**, **PrimeReact** y **Node v22**.
 
-> **Nota:** El efecto *Magic Bento* aquí es una implementación propia minimalista con GSAP (tilt/parallax + spotlight). No depende de la librería externa, así evitamos problemas de licencias o cambios en APIs.
+> **Nota:** El efecto *Magic Bento* aquí es una implementación propia minimalista con GSAP (tilt/parallax + spotlight). No depende de la librería externa, así nos evitamos problemas de licencias o cambios en APIs.
 
 ## Requisitos
 - Node.js >= 22
